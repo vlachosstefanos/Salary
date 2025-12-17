@@ -1,0 +1,121 @@
+<h2>Registration Form</h2>
+<form id="myForm" name="myForm" onSubmit="register();return false;">
+  <div>
+    <label for="name">Full Name</label>
+    <input
+      type="text"
+      name="name"
+      id="name"
+      pattern="[A-Za-z]{3,30}"
+      required
+    />
+  </div>
+
+  <div>
+    <label for="addres"> Address</label>
+    <input type="text" name="address" id="address" required />
+    <label for="phone_number">Telephone</label>
+    <input
+      type="text"
+      id="phone_number"
+      name="phone_number"
+      pattern="[0-9]{1,14}"
+      required
+    />
+  </div>
+  <div>
+    <label for="bank_account">IBAN</label>
+    <input type="number" id="bank_account" name="bank_account" required />
+
+    <label for="bank_name">Bank Name</label>
+    <input type="text" name="bank_name" id="bank_name" required />
+  </div>
+  <div>
+    <label for="married">Married</label>
+    <input
+      type="radio"
+      name="marital_status"
+      id="married"
+      value="married"
+      onclick="showChildrenOptions()"
+      ;
+      required
+    />
+    <label for="single">Single</label>
+    <input
+      type="radio"
+      name="marital_status"
+      id="single"
+      value="single"
+      onclick="hideChildrenOptions()"
+    />
+  </div>
+  <div id="children" hidden>
+    <div>
+      <label for="numberOfChildren">Number of children:</label>
+      <input type="number" name="numberOfChildren" id="numberOfChildren" />
+    </div>
+    <div>
+      <label for="numberOfUnderaged">Number of underaged children:</label>
+      <input type="number" name="numberOfUnderaged" id="numberOfUnderaged" />
+    </div>
+  </div>
+  <div>
+    <label for="contract">Contract</label>
+    <input
+      type="radio"
+      name="typeOfEmployee"
+      id="contract"
+      value="contract"
+      onclick="showContractOptions()"
+      required
+    />
+    <label for="permanent">Permanent</label>
+    <input
+      type="radio"
+      name="typeOfEmployee"
+      id="permanent"
+      value="permanent"
+      onclick="hideContractOptions()"
+    />
+  </div>
+  <div>
+    <label for="admin">Administrative</label>
+    <input type="radio" name="personnel" id="admin" value="admin" required />
+    <label for="edu">Educational</label>
+    <input type="radio" name="personnel" id="edu" value="edu" />
+  </div>
+
+  <div>
+    <label for="hireDate">Start date:</label>
+    <input
+      type="date"
+      id="hireDate"
+      name="hireDate"
+      min="2016-01-01"
+      required
+    />
+  </div>
+  <div id="contractOptions" hidden>
+    <div>
+      <label for="contractEnd">End of contract:</label>
+      <input
+        type="date"
+        id="contractEnd"
+        name="contractEnd"
+        min="2016-01-01"
+        required
+      />
+    </div>
+    <div>
+      <label for="salary">Starting salary:</label>
+      <input type="number" name="salary" id="salary" />
+    </div>
+  </div>
+  <div>
+    <label for="department">Department</label>
+    <input type="text" name="department" id="department" required />
+  </div>
+
+  <input type="submit" class="button" id="submitBut" value="Register" />
+</form>

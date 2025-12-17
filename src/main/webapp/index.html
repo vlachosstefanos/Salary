@@ -1,0 +1,66 @@
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="keywords" content="HTML, CSS, Form" />
+    <meta name="author" content="Panagiotis Liakakos" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="js/registration.js"></script>
+    <script src="js/init.js"></script>
+    <script src="js/registerOptions.js"></script>
+    <script src="js/delete.js"></script>
+    <script src="js/update.js"></script>
+    <script src="js/list.js"></script>
+    <script src="js/deleteUser.js"></script>
+  </head>
+
+  <header class="hy360"><h1>UOC Database</h1></header>
+
+  <body>
+    <div id="buttons">
+      <div>
+        <button id="databaseInit" onclick="init()">INITIALISE DATABASE</button>
+        <button id="databaseClean" onclick="cleanTables()">
+          DELETE DATABASE
+        </button>
+      </div>
+      <button
+        class="button"
+        id="newpermastaff"
+        onclick="showRegistrationForm()"
+      >
+        ADD EMPLOYEE
+      </button>
+
+      <button class="button" id="updateinfo" onclick="showUpdateOptions()">
+        UPDATE EMPLOYEE INFO
+      </button>
+
+      <button class="button" id="changepayment">CHANGE PAYMENT</button>
+
+      <button class="button" id="dismissal" onclick="showDeleteOptions()">
+        DISMISSAL
+      </button>
+
+      <button class="button" id="retirement">RETIREMENT</button>
+      <button class="button" id="showAll" onclick="showAllEmployees()">
+        SHOW ALL EMPLOYEES
+      </button>
+      <button class="button" id="showContract" onclick="showAllContract()">
+        SHOW ALL CONTRACT EMPLOYEES
+      </button>
+      <button class="button" id="showPerm" onclick="showAllPermanent()">
+        SHOW ALL PERMANENT EMPLOYEES
+      </button>
+      <button class="button" id="showAdmin" onclick="showAllAdmin()">
+        SHOW ALL ADMIN EMPLOYEES
+      </button>
+      <button class="button" id="showEdu" onclick="showAllEdu()">
+        SHOW ALL EDU EMPLOYEES
+      </button>
+    </div>
+    <div id="ajaxContent"></div>
+    <div id="ajaxContent2"></div>
+  </body>
+</html>
